@@ -29,6 +29,9 @@ A Telegram-based movie ticket booking assistant built using n8n, Google Gemini, 
 4. Validates inputs
 5. Saves booking to Google Sheets
 6. Sends confirmation message
+7. https://github.com/siyaamodi/movie-booking-bot-workflow.json/blob/main/20260504_120818.jpg.jpeg
+8. https://github.com/siyaamodi/movie-booking-bot-workflow.json/blob/main/Screenshot_20260504-120723_LinkedIn.jpg.jpeg
+9. https://github.com/siyaamodi/movie-booking-bot-workflow.json/blob/main/20260504_120755.jpg.jpeg
 
 ## ⚠️ Limitations
 
